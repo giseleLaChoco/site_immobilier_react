@@ -1,0 +1,28 @@
+
+*{
+  margin: 0 !important;
+  padding: 0;
+  box-sizing: border-box;
+}
+  
+
+:root{
+  --primary-color: #1877f2;
+}
+
+body {
+  font-family: "Roboto",sans-serif;
+  background-color: #f0f0f0 !important;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+.container{
+  max-width: 1200px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0 30px;
+}

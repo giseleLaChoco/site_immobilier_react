@@ -1,0 +1,84 @@
+
+.details{
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 5px;
+}
+
+.detail {
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+   width: 100%;
+   /* padding: 0 10px; */
+   padding-bottom: 40px;
+}
+.detail .image{
+    width: 100%;
+    height: 400px;
+    text-align: center;
+}
+.detail .image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.detail .container .info{
+    display: flex ;
+    justify-content: space-between;
+}
+.detail h3{
+    color: #555;
+    font-size: 22px;
+    padding-bottom: 30px;
+}
+.info span{
+    color: #f55;
+}
+.info button{
+    border: 1px solid transparent;
+    outline: none;
+    padding: 5px 15px;
+    border-radius: 20px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+/* .info button:hover{
+    background: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+} */
+.similar-list{
+    background: #ffffff;
+    padding: 15px;
+    margin-top: 20px;
+    position: sticky !important;
+    top: 0;
+    align-self: flex-start;
+}
+
+.similar-container{
+    width: 100%;
+    padding-top: 20px;
+    padding-left: 5px;
+}
+.similar-container .item{
+    width: 100%;
+    display: block;
+    padding: 10px 0;
+    border-bottom: .5px solid var(--primary-color);
+    transition: .3s;
+}
+.similar-container .item:hover{
+    background: var(--primary-color);
+}
+.item p {
+    font-size: 18px;
+    color: #333;
+    transition: .3s;
+}
+
+.similar-container .item:hover p{
+    color: #fff !important;
+    transform: translateX(10px);
+}

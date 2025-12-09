@@ -1,0 +1,32 @@
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: #1877f2;
+    place-items: center;
+}
+
+.header-container {
+    max-width: 1200px;
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo{
+    color: #fff;
+}
+
+nav a{
+    text-decoration: none;
+    color: #fff;
+    padding-right: 20px;
+    transition: all .3s ease;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
